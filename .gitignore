@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environments
+venv/
+env/
+football/
+
+# Large / generated stuff
+models/
+input_videos/
+output_videos/
+runs/
+*.pt
+*.onnx
+*.engine
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
