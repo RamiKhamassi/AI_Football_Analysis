@@ -54,7 +54,7 @@ AI_Football_Analysis/
 
 1. Clone the repository:
 ```
-git clone https://github.com/yourusername/AI_Football_Analysis.git
+git clone https://github.com/RamiKhamassi/AI_Football_Analysis.git
 cd AI_Football_Analysis
 ```
 
